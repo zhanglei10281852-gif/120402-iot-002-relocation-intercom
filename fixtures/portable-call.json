@@ -1,0 +1,6 @@
+[
+  {"kind":"hello","device":"portable-01","boot":"day-a","tick_ms":300,"features":["caption","display","media-ack"],"buffer_chunks":2},
+  {"kind":"ring","device":"portable-01","boot":"day-a","ring":"porch-5","recipient":"resident-7","tick_ms":420},
+  {"kind":"caption","device":"portable-01","boot":"day-a","ring":"porch-5","chunk":1,"revision":1,"caption":"请到旧楼东门"},
+  {"kind":"caption","device":"portable-01","boot":"day-a","ring":"porch-5","chunk":1,"revision":2,"caption":"请到周转房东门"}
+]

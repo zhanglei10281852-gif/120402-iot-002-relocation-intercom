@@ -1,0 +1,12 @@
+[
+  {"action":"open"},
+  {"action":"frame","type":1,"seq":65533,"payload":{"terminal":"old-door-b","boot":"day-a","tick_ms":1000,"features":["audio","display"],"buffer_chunks":3}},
+  {"action":"frame","type":16,"seq":65534,"split_at":8,"payload":{"ring":"ring-19","recipient":"resident-2","tick_ms":1080}},
+  {"action":"frame","type":18,"seq":65535,"payload":{"ring":"ring-19","chunk":1,"duration_ms":1,"pcm_base64":"AAAAAAAAAAAAAAAAAAAAAA=="}},
+  {"action":"close"},
+  {"action":"open","wait_ms":40},
+  {"action":"frame","type":1,"seq":0,"payload":{"terminal":"old-door-b","boot":"day-a","tick_ms":1200,"features":["audio","display"],"buffer_chunks":3}},
+  {"action":"frame","type":16,"seq":65534,"payload":{"ring":"ring-19","recipient":"resident-2","tick_ms":1080}},
+  {"action":"frame","type":18,"seq":1,"payload":{"ring":"ring-19","chunk":2,"duration_ms":1,"pcm_base64":"AQABAAEAAQABAAEAAQABAA=="}},
+  {"action":"close","wait_ms":50}
+]

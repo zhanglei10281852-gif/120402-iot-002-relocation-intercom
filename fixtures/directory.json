@@ -1,0 +1,12 @@
+{
+  "sites": {"unit-b": {"link": "resident-original"}, "swing-block": {"link": "resident-relocation"}},
+  "terminals": [
+    {"id":"old-door-b","location":"unit-b","modes":["audio"],"can_confirm_dialog":false},
+    {"id":"portable-01","location":"swing-block","modes":["caption"],"can_confirm_dialog":true},
+    {"id":"partner-seat","location":"consulting-desk","modes":["audio","caption"],"can_confirm_dialog":true}
+  ],
+  "people": [
+    {"id":"resident-2","routes":[{"endpoint":"old-door-b","purpose":"audio"},{"endpoint":"partner-seat","purpose":"in-person-notice","only_notify":true}]},
+    {"id":"resident-7","routes":[{"endpoint":"portable-01","purpose":"caption"}]}
+  ]
+}
